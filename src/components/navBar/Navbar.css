@@ -1,0 +1,4 @@
+/* Navbar specific overrides (kept minimal since global.css covers most) */
+.navbar .items ul{margin:0;padding:0}
+.navbar .items li{list-style:none}
+.navbar .logo img{height:48px}
